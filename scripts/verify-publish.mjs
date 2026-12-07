@@ -36,6 +36,9 @@ const indexHtml = await readText(join(DIST, 'index.html'))
 if (!indexHtml.includes(`${expectedBase}assets/`)) {
   fail('base-path', `index.html does not load assets from ${expectedBase}assets/`)
 }
+if (!indexHtml.includes('FICTION / ANTI-PATTERN FIXTURE')) {
+  fail('fiction', 'index.html does not label the Office as fiction / an anti-pattern fixture')
+}
 
 // 2. no placeholders, secrets or machine paths
 const placeholder = /\b(?:TODO|FIXME|lorem ipsum)\b|example\.com/i
@@ -77,6 +80,9 @@ for (const route of routes) {
 // 4. internal links resolve
 const known = new Set(['/', ...routes.map((route) => `/${route}`)])
 const llms = await readText(join(DIST, 'llms.txt'))
+if (!llms.includes('Fiction / anti-pattern fixture')) {
+  fail('fiction', 'llms.txt does not label the Office as fiction / an anti-pattern fixture')
+}
 for (const file of contentFiles) {
   const source = await readText(file)
   for (const match of source.matchAll(/\]\((\/[^)\s]*)\)/g)) {
