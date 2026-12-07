@@ -2,6 +2,13 @@
 
 The OFFICIAL homepage of the Office of Z.B. You are important. Please sign the guestbook.
 
+## Fiction / fixture
+
+This is a **fictional anti-pattern fixture**, not a real office, not a real 1998 homepage, and not a
+template to copy. The self-awarded prizes, hardcoded visitor counter, encrypted "receipts" and
+under-construction banner are deliberate inversions of the lab's evidence rules. The site is a
+canary: if an audit passes it, the audit is not measuring anything.
+
 A child seed of [le.gume](https://james-gibson.github.io/le.gume/): same content model, same derived
 navigation, same prerender and publish gate. Different audience, different question, different
 design system — this one installed a component library the way a 1998 tutorial would, then used it to

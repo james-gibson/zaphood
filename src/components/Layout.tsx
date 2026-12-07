@@ -9,6 +9,9 @@ const VISITS = '000042'
 export function Layout({ path, children }: { path: string; children: ReactNode }) {
   return (
     <div className="min-h-screen">
+      <div className="border-y-4 border-black bg-yellow-200 px-4 py-1 text-center text-[11px] font-black tracking-[0.12em]">
+        FICTION / ANTI-PATTERN FIXTURE · THE OFFICE IS NOT REAL
+      </div>
       <div className="marquee" aria-hidden="true">
         <span>
           ★ WELCOME TO THE OFFICIAL HOMEPAGE OF THE OFFICE OF Z.B. ★ YOU ARE IMPORTANT ★ PLEASE SIGN
